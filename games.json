@@ -46,6 +46,18 @@
     "feed": "gamerpower"
   },
   {
+    "id": "itch-outbreak-breaker",
+    "platform": "itch",
+    "title": "OUTBREAK BREAKER",
+    "image": "https://www.gamerpower.com/offers/1b/6b0c6dc1bd9f4.jpg",
+    "description": "Claim OUTBREAK BREAKER for free via itch.io! OUTBREAK BREAKER is a 3D action survival game.",
+    "claimUrl": "https://www.gamerpower.com/open/outbreak-breaker-itch-io-giveaway",
+    "startDate": "2026-11-29T18:54:01",
+    "endDate": "2026-12-03T05:29:00",
+    "source": "auto",
+    "feed": "gamerpower"
+  },
+  {
     "id": "epic-bread-and-fred",
     "platform": "epic",
     "title": "Bread and Fred",

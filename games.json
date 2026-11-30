@@ -10,30 +10,6 @@
     "endDate": "2026-10-12T22:30:00"
   },
   {
-    "id": "gog-dead-age-2",
-    "platform": "gog",
-    "title": "Dead Age 2",
-    "image": "https://www.gamerpower.com/offers/1b/6b0969de22e37.jpg",
-    "description": "Download Dead Age 2 for free via GOG! Dead Age 2 is a fun indie survival RPG with rogue-like features, fast-paced turn-based combat and survival all in one.",
-    "claimUrl": "https://www.gamerpower.com/open/dead-age-2-gog-giveaway",
-    "startDate": "2026-11-27T12:00:38",
-    "endDate": "2026-11-30T20:10:09",
-    "source": "auto",
-    "feed": "gamerpower"
-  },
-  {
-    "id": "itch-boots-quest-dx",
-    "platform": "itch",
-    "title": "Boots Quest DX",
-    "image": "https://www.gamerpower.com/offers/1b/64cd77c7ac5fe.jpg",
-    "description": "Download Boots Quest DX for free on itch.io! Boots Quest DX is a small adventure game with lots of puzzles and items to collect!",
-    "claimUrl": "https://www.gamerpower.com/open/boots-quest-dx-itch-io-giveaway",
-    "startDate": "2026-07-31T17:40:25",
-    "endDate": "2026-12-01T05:29:59",
-    "source": "auto",
-    "feed": "gamerpower"
-  },
-  {
     "id": "epic-contractor-the-clean-up-part-2",
     "platform": "epic",
     "title": "Contractor: The Clean Up Part 2",

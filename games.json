@@ -10,54 +10,6 @@
     "endDate": "2026-10-12T22:30:00"
   },
   {
-    "id": "epic-contractor-the-clean-up-part-2",
-    "platform": "epic",
-    "title": "Contractor: The Clean Up Part 2",
-    "image": "https://www.gamerpower.com/offers/1b/6afc554f06761.jpg",
-    "description": "Score Contractor: The Clean Up Part 2 for free via Epic Games Store! Take control of a powerful loader and clear construction sites filled with rubble, broken concrete, and debris.",
-    "claimUrl": "https://www.gamerpower.com/open/contractor-the-clean-up-part-2-epic-games-giveaway",
-    "startDate": "2026-11-17T13:53:27",
-    "endDate": "2026-12-03T05:29:00",
-    "source": "auto",
-    "feed": "gamerpower"
-  },
-  {
-    "id": "itch-outbreak-breaker",
-    "platform": "itch",
-    "title": "OUTBREAK BREAKER",
-    "image": "https://www.gamerpower.com/offers/1b/6b0c6dc1bd9f4.jpg",
-    "description": "Claim OUTBREAK BREAKER for free via itch.io! OUTBREAK BREAKER is a 3D action survival game.",
-    "claimUrl": "https://www.gamerpower.com/open/outbreak-breaker-itch-io-giveaway",
-    "startDate": "2026-11-29T18:54:01",
-    "endDate": "2026-12-03T05:29:00",
-    "source": "auto",
-    "feed": "gamerpower"
-  },
-  {
-    "id": "epic-bread-and-fred",
-    "platform": "epic",
-    "title": "Bread and Fred",
-    "image": "https://cdn1.epicgames.com/spt-assets/545b4dd8bb364c12b719268198a93ef3/bread-and-fred-3jnwn.jpg",
-    "description": "Grab your best bud for help in this new co-op challenge to help two adorable penguins, Bread and Fred, reach the top of the snowy summit. Time your jumps, cling to walls and swing across gaps to see how far you can make it before you tumble all the way back down the mountain.",
-    "claimUrl": "https://store.epicgames.com/en-US/p/bread-and-fred-1db362",
-    "startDate": "2026-11-26T21:30:00",
-    "endDate": "2026-12-03T21:30:00",
-    "source": "auto",
-    "feed": "epic"
-  },
-  {
-    "id": "epic-firestone-idle-clicker-online-rpg",
-    "platform": "epic",
-    "title": "Firestone – Idle Clicker Online RPG",
-    "image": "https://cdn1.epicgames.com/spt-assets/69576a28f7154fe9a0dce97508da5163/firestone-online-idle-rpg-1inmf.jpg",
-    "description": "Your heroes never stop fighting. Build an unstoppable team in a fantasy idle RPG with AFK progression and offline rewards. Collect heroes and powerful gear, master formations, defeat epic bosses, and return to bigger rewards and endless incremental growth.",
-    "claimUrl": "https://store.epicgames.com/en-US/p/firestone-online-idle-rpg-bfd04b",
-    "startDate": "2026-11-26T21:30:00",
-    "endDate": "2026-12-03T21:30:00",
-    "source": "auto",
-    "feed": "epic"
-  },
-  {
     "id": "itch-ba-b",
     "platform": "itch",
     "title": "Ba Bị",
@@ -66,6 +18,18 @@
     "claimUrl": "https://www.gamerpower.com/open/n-a",
     "startDate": "2026-11-27T23:50:04",
     "endDate": "2026-12-05T05:29:00",
+    "source": "auto",
+    "feed": "gamerpower"
+  },
+  {
+    "id": "gog-overclocked-a-history-of-violence",
+    "platform": "gog",
+    "title": "Overclocked: A History of Violence",
+    "image": "https://www.gamerpower.com/offers/1b/6b1025ea2cb90.jpg",
+    "description": "Claim  Overclocked: A History of Violence for free via GOG! Overclocked: A History of Violence is a 3d point and click adventure game with a cinematic atmosphere.",
+    "claimUrl": "https://www.gamerpower.com/open/overclocked-a-history-of-violence-gog-giveaway",
+    "startDate": "2026-12-02T14:36:34",
+    "endDate": "2026-12-06T05:29:00",
     "source": "auto",
     "feed": "gamerpower"
   },
@@ -80,6 +44,30 @@
     "endDate": "2026-12-07T05:29:00",
     "source": "auto",
     "feed": "gamerpower"
+  },
+  {
+    "id": "epic-mafia-hotel",
+    "platform": "epic",
+    "title": "MAFIA HOTEL",
+    "image": "https://www.gamerpower.com/offers/1b/6add376bc36a0.jpg",
+    "description": "Claim MAFIA HOTEL for free via Epic Games Store! MAFIA HOTEL is a 3d multiplayer social deduction game for up to 16 players.",
+    "claimUrl": "https://www.gamerpower.com/open/mafia-hotel-epic-games-giveaway",
+    "startDate": "2026-12-03T14:12:48",
+    "endDate": "2026-12-08T05:29:00",
+    "source": "auto",
+    "feed": "gamerpower"
+  },
+  {
+    "id": "epic-strange-antiquities",
+    "platform": "epic",
+    "title": "Strange Antiquities",
+    "image": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
+    "description": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to Strange Horticulture, it blends exploration to uncover strange secrets.",
+    "claimUrl": "https://store.epicgames.com/en-US/p/strange-antiquities-e37660",
+    "startDate": "2026-12-03T21:30:00",
+    "endDate": "2026-12-10T21:30:00",
+    "source": "auto",
+    "feed": "epic"
   },
   {
     "id": "itch-rulebound",

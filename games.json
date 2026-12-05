@@ -10,18 +10,6 @@
     "endDate": "2026-10-12T22:30:00"
   },
   {
-    "id": "itch-ba-b",
-    "platform": "itch",
-    "title": "Ba Bị",
-    "image": "https://www.gamerpower.com/offers/1b/6b0a1024d09c7.jpg",
-    "description": "Download Ba Bị for free on itch.io! Ba Bị 3D is a puzzle game based on Vietnamese folklore.",
-    "claimUrl": "https://www.gamerpower.com/open/n-a",
-    "startDate": "2026-11-27T23:50:04",
-    "endDate": "2026-12-05T05:29:00",
-    "source": "auto",
-    "feed": "gamerpower"
-  },
-  {
     "id": "gog-overclocked-a-history-of-violence",
     "platform": "gog",
     "title": "Overclocked: A History of Violence",

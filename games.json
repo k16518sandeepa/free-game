@@ -10,18 +10,6 @@
     "endDate": "2026-10-12T22:30:00"
   },
   {
-    "id": "epic-mafia-hotel",
-    "platform": "epic",
-    "title": "MAFIA HOTEL",
-    "image": "https://www.gamerpower.com/offers/1b/6add376bc36a0.jpg",
-    "description": "Claim MAFIA HOTEL for free via Epic Games Store! MAFIA HOTEL is a 3d multiplayer social deduction game for up to 16 players.",
-    "claimUrl": "https://www.gamerpower.com/open/mafia-hotel-epic-games-giveaway",
-    "startDate": "2026-12-03T14:12:48",
-    "endDate": "2026-12-08T05:29:00",
-    "source": "auto",
-    "feed": "gamerpower"
-  },
-  {
     "id": "epic-strange-antiquities",
     "platform": "epic",
     "title": "Strange Antiquities",
@@ -32,6 +20,30 @@
     "endDate": "2026-12-10T21:30:00",
     "source": "auto",
     "feed": "epic"
+  },
+  {
+    "id": "epic-julai",
+    "platform": "epic",
+    "title": "Julai",
+    "image": "https://www.gamerpower.com/offers/1b/6b16dd6860538.jpg",
+    "description": "Scoop Julai for free via Epic Games Store! Julai is a indie 3d sci-fi shooter.",
+    "claimUrl": "https://www.gamerpower.com/open/julai-epic-games-giveaway",
+    "startDate": "2026-12-07T16:53:04",
+    "endDate": "2026-12-15T05:29:00",
+    "source": "auto",
+    "feed": "gamerpower"
+  },
+  {
+    "id": "epic-zi",
+    "platform": "epic",
+    "title": "Zi",
+    "image": "https://www.gamerpower.com/offers/1b/6b16def33d391.jpg",
+    "description": "Download Zi for free on Epic Games Store! Zi is a 3d casual battle tank shooter with physics and a map editor.",
+    "claimUrl": "https://www.gamerpower.com/open/zi-epic-games-giveaway",
+    "startDate": "2026-12-07T16:59:39",
+    "endDate": "2026-12-15T05:29:00",
+    "source": "auto",
+    "feed": "gamerpower"
   },
   {
     "id": "itch-rulebound",

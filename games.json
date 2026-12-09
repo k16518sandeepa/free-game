@@ -22,6 +22,18 @@
     "feed": "epic"
   },
   {
+    "id": "steam-call-of-juarez-gunslinger",
+    "platform": "steam",
+    "title": "Call of Juarez: Gunslinger",
+    "image": "https://www.gamerpower.com/offers/1b/61b24798b4c85.jpg",
+    "description": "Grab Call of Juarez: Gunslinger for free on Steam! Call of Juarez Gunslinger is an epic arcade-style shooting game with stunning Western landscapes and lots of action.",
+    "claimUrl": "https://www.gamerpower.com/open/call-of-juarez-gunslinger",
+    "startDate": "2026-12-09T18:40:38",
+    "endDate": "2026-12-12T05:29:00",
+    "source": "auto",
+    "feed": "gamerpower"
+  },
+  {
     "id": "epic-julai",
     "platform": "epic",
     "title": "Julai",

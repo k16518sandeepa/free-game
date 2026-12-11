@@ -10,18 +10,6 @@
     "endDate": "2026-10-12T22:30:00"
   },
   {
-    "id": "steam-call-of-juarez-gunslinger",
-    "platform": "steam",
-    "title": "Call of Juarez: Gunslinger",
-    "image": "https://www.gamerpower.com/offers/1b/61b24798b4c85.jpg",
-    "description": "Grab Call of Juarez: Gunslinger for free on Steam! Call of Juarez Gunslinger is an epic arcade-style shooting game with stunning Western landscapes and lots of action.",
-    "claimUrl": "https://www.gamerpower.com/open/call-of-juarez-gunslinger",
-    "startDate": "2026-12-09T18:40:38",
-    "endDate": "2026-12-12T05:29:00",
-    "source": "auto",
-    "feed": "gamerpower"
-  },
-  {
     "id": "epic-julai",
     "platform": "epic",
     "title": "Julai",
@@ -66,6 +54,18 @@
     "claimUrl": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway",
     "startDate": "2026-11-27T23:40:28",
     "endDate": "2027-01-01T05:29:00",
+    "source": "auto",
+    "feed": "gamerpower"
+  },
+  {
+    "id": "itch-will-glow-the-wisp-itchio",
+    "platform": "itch",
+    "title": "Will Glow the Wisp (itchio)",
+    "image": "https://www.gamerpower.com/offers/1b/626ffdf25e02f.jpg",
+    "description": "Download Will Glow the Wisp for free on itch.io! Will Glow the Wisp is a minimalist platformer with lots of particles and bullets.",
+    "claimUrl": "https://www.gamerpower.com/open/will-glow-the-wisp-itchio",
+    "startDate": "2026-12-11T16:08:44",
+    "endDate": "2027-01-06T05:29:59",
     "source": "auto",
     "feed": "gamerpower"
   },

@@ -10,18 +10,6 @@
     "endDate": "2026-10-12T22:30:00"
   },
   {
-    "id": "epic-strange-antiquities",
-    "platform": "epic",
-    "title": "Strange Antiquities",
-    "image": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
-    "description": "Strange Antiquities is a game set in Undermere, where you explore occult artifacts and solve dark mysteries. As an apprentice thaumaturge, you'll identify magical items and help townsfolk. A sequel to Strange Horticulture, it blends exploration to uncover strange secrets.",
-    "claimUrl": "https://store.epicgames.com/en-US/p/strange-antiquities-e37660",
-    "startDate": "2026-12-03T21:30:00",
-    "endDate": "2026-12-10T21:30:00",
-    "source": "auto",
-    "feed": "epic"
-  },
-  {
     "id": "steam-call-of-juarez-gunslinger",
     "platform": "steam",
     "title": "Call of Juarez: Gunslinger",
@@ -56,6 +44,18 @@
     "endDate": "2026-12-15T05:29:00",
     "source": "auto",
     "feed": "gamerpower"
+  },
+  {
+    "id": "epic-skull-and-bones-deluxe-edition",
+    "platform": "epic",
+    "title": "Skull and Bones Deluxe Edition",
+    "image": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
+    "description": "Skull and Bones Deluxe Edition",
+    "claimUrl": "https://store.epicgames.com/en-US/p/skull-and-bones--deluxe-edition",
+    "startDate": "2026-12-10T21:30:00",
+    "endDate": "2026-12-17T21:30:00",
+    "source": "auto",
+    "feed": "epic"
   },
   {
     "id": "itch-rulebound",

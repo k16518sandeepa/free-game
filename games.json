@@ -10,26 +10,14 @@
     "endDate": "2026-10-12T22:30:00"
   },
   {
-    "id": "epic-julai",
-    "platform": "epic",
-    "title": "Julai",
-    "image": "https://www.gamerpower.com/offers/1b/6b16dd6860538.jpg",
-    "description": "Scoop Julai for free via Epic Games Store! Julai is a indie 3d sci-fi shooter.",
-    "claimUrl": "https://www.gamerpower.com/open/julai-epic-games-giveaway",
-    "startDate": "2026-12-07T16:53:04",
-    "endDate": "2026-12-15T05:29:00",
-    "source": "auto",
-    "feed": "gamerpower"
-  },
-  {
-    "id": "epic-zi",
-    "platform": "epic",
-    "title": "Zi",
-    "image": "https://www.gamerpower.com/offers/1b/6b16def33d391.jpg",
-    "description": "Download Zi for free on Epic Games Store! Zi is a 3d casual battle tank shooter with physics and a map editor.",
-    "claimUrl": "https://www.gamerpower.com/open/zi-epic-games-giveaway",
-    "startDate": "2026-12-07T16:59:39",
-    "endDate": "2026-12-15T05:29:00",
+    "id": "steam-letter-quest-grimm-s-journey-remastered-steam-key",
+    "platform": "steam",
+    "title": "Letter Quest: Grimm's Journey Remastered Steam Key",
+    "image": "https://www.gamerpower.com/offers/1b/6aeb27dbc0e38.jpg",
+    "description": "Grab free Steam keys for Letter Quest: Grimm's Journey Remastered via Fanatical! Letter Quest: Grimm's Journey Remastered is a 2d turn-based RPG with clever wordplay. Don´t miss it!",
+    "claimUrl": "https://www.gamerpower.com/open/letter-quest-grimm-s-journey-remastered-steam-key-giveaway",
+    "startDate": "2026-12-14T14:36:46",
+    "endDate": "2026-12-16T05:29:00",
     "source": "auto",
     "feed": "gamerpower"
   },
@@ -44,6 +32,18 @@
     "endDate": "2026-12-17T21:30:00",
     "source": "auto",
     "feed": "epic"
+  },
+  {
+    "id": "epic-bunnyhop",
+    "platform": "epic",
+    "title": "Bunnyhop",
+    "image": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
+    "description": "Hop into something adorable! Bunnyhop is a cozy little side-scrolling adventure set in Cloverbell Valley, where you'll bounce through all four changing seasons gathering fresh veggies and rescuing your bunny buddies. And right now you can grab it free to keep on the Epic Games Store until December 3",
+    "claimUrl": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
+    "startDate": "2026-12-14T23:20:51",
+    "endDate": "2027-01-01T05:29:00",
+    "source": "auto",
+    "feed": "gamerpower"
   },
   {
     "id": "itch-rulebound",

@@ -10,18 +10,6 @@
     "endDate": "2026-10-12T22:30:00"
   },
   {
-    "id": "steam-letter-quest-grimm-s-journey-remastered-steam-key",
-    "platform": "steam",
-    "title": "Letter Quest: Grimm's Journey Remastered Steam Key",
-    "image": "https://www.gamerpower.com/offers/1b/6aeb27dbc0e38.jpg",
-    "description": "Grab free Steam keys for Letter Quest: Grimm's Journey Remastered via Fanatical! Letter Quest: Grimm's Journey Remastered is a 2d turn-based RPG with clever wordplay. Don´t miss it!",
-    "claimUrl": "https://www.gamerpower.com/open/letter-quest-grimm-s-journey-remastered-steam-key-giveaway",
-    "startDate": "2026-12-14T14:36:46",
-    "endDate": "2026-12-16T05:29:00",
-    "source": "auto",
-    "feed": "gamerpower"
-  },
-  {
     "id": "epic-skull-and-bones-deluxe-edition",
     "platform": "epic",
     "title": "Skull and Bones Deluxe Edition",
@@ -54,6 +42,18 @@
     "claimUrl": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway",
     "startDate": "2026-11-27T23:40:28",
     "endDate": "2027-01-01T05:29:00",
+    "source": "auto",
+    "feed": "gamerpower"
+  },
+  {
+    "id": "epic-courier-of-the-dead",
+    "platform": "epic",
+    "title": "Courier of the Dead",
+    "image": "https://www.gamerpower.com/offers/1b/6b21cfbee416f.jpg",
+    "description": "Some deliveries are heavier than others. Courier of the Dead is a slow-burn psychological adventure game where you carry messages from the dead so their souls can finally rest. It is free to keep on the Epic Games Store for a limited time, so grab it before this route closes for good!",
+    "claimUrl": "https://www.gamerpower.com/open/courier-of-the-dead-epic-games-giveaway",
+    "startDate": "2026-12-16T00:12:05",
+    "endDate": "2027-01-04T05:29:00",
     "source": "auto",
     "feed": "gamerpower"
   },

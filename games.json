@@ -22,6 +22,18 @@
     "feed": "epic"
   },
   {
+    "id": "itch-molokaust",
+    "platform": "itch",
+    "title": "MOLOKAUST",
+    "image": "https://www.gamerpower.com/offers/1b/6ae25ef1a9917.jpg",
+    "description": "Download MOLOKAUST for free via itch.io! MOLOKAUST is a 3d first-person survival game with realistic graphics and unforgiving gameplay.",
+    "claimUrl": "https://www.gamerpower.com/open/molokaust-itch-io-giveaway",
+    "startDate": "2026-10-28T22:15:37",
+    "endDate": "2026-12-21T05:29:00",
+    "source": "auto",
+    "feed": "gamerpower"
+  },
+  {
     "id": "epic-bunnyhop",
     "platform": "epic",
     "title": "Bunnyhop",

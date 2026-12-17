@@ -10,14 +10,14 @@
     "endDate": "2026-10-12T22:30:00"
   },
   {
-    "id": "epic-skull-and-bones-deluxe-edition",
+    "id": "epic-my-time-at-sandrock",
     "platform": "epic",
-    "title": "Skull and Bones Deluxe Edition",
-    "image": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
-    "description": "Skull and Bones Deluxe Edition",
-    "claimUrl": "https://store.epicgames.com/en-US/p/skull-and-bones--deluxe-edition",
-    "startDate": "2026-12-10T21:30:00",
-    "endDate": "2026-12-17T21:30:00",
+    "title": "My Time at Sandrock",
+    "image": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
+    "description": "My Time at Sandrock",
+    "claimUrl": "https://store.epicgames.com/en-US/p/my-time-at-sandrock",
+    "startDate": "2026-12-17T21:30:00",
+    "endDate": "2026-12-18T21:30:00",
     "source": "auto",
     "feed": "epic"
   },
@@ -30,6 +30,18 @@
     "claimUrl": "https://www.gamerpower.com/open/molokaust-itch-io-giveaway",
     "startDate": "2026-10-28T22:15:37",
     "endDate": "2026-12-21T05:29:00",
+    "source": "auto",
+    "feed": "gamerpower"
+  },
+  {
+    "id": "epic-the-dark-meadow-mobile",
+    "platform": "epic",
+    "title": "The Dark Meadow (Mobile)",
+    "image": "https://www.gamerpower.com/offers/1b/6b24205b9fe59.jpg",
+    "description": "The Dark Meadow is free until December 24 on the Epic Games Store App for Android and iOS. Explore the ruins of Montclair Hospital with a crossbow and sword in this dark fairytale game from Phosphor Games. Note: May not be available in all regions.",
+    "claimUrl": "https://www.gamerpower.com/open/the-dark-meadow-mobile-giveaway",
+    "startDate": "2026-12-17T18:18:11",
+    "endDate": "2026-12-25T05:29:00",
     "source": "auto",
     "feed": "gamerpower"
   },

@@ -10,16 +10,28 @@
     "endDate": "2026-10-12T22:30:00"
   },
   {
-    "id": "epic-my-time-at-sandrock",
+    "id": "epic-plateup",
     "platform": "epic",
-    "title": "My Time at Sandrock",
-    "image": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
-    "description": "My Time at Sandrock",
-    "claimUrl": "https://store.epicgames.com/en-US/p/my-time-at-sandrock",
-    "startDate": "2026-12-17T21:30:00",
-    "endDate": "2026-12-18T21:30:00",
+    "title": "PlateUp!",
+    "image": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png",
+    "description": "PlateUp!",
+    "claimUrl": "https://store.epicgames.com/en-US/p/plateup-a99631",
+    "startDate": "2026-12-18T21:30:00",
+    "endDate": "2026-12-19T21:30:00",
     "source": "auto",
     "feed": "epic"
+  },
+  {
+    "id": "steam-breathedge-key",
+    "platform": "steam",
+    "title": "Breathedge Key",
+    "image": "https://www.gamerpower.com/offers/1b/6747512096284.jpg",
+    "description": "Let’s explore space! Fanatical is back with another cool Steam giveaway! Claim free Steam keys for Breathedge! Breathedge is an engaging space survival adventure game that lets you craft tools, pilot vehicles, and even take control of space stations. Check it out!",
+    "claimUrl": "https://www.gamerpower.com/open/breathedge-steam-key-giveaway",
+    "startDate": "2026-12-18T14:30:56",
+    "endDate": "2026-12-20T05:29:00",
+    "source": "auto",
+    "feed": "gamerpower"
   },
   {
     "id": "itch-molokaust",
@@ -30,6 +42,30 @@
     "claimUrl": "https://www.gamerpower.com/open/molokaust-itch-io-giveaway",
     "startDate": "2026-10-28T22:15:37",
     "endDate": "2026-12-21T05:29:00",
+    "source": "auto",
+    "feed": "gamerpower"
+  },
+  {
+    "id": "steam-vampire-party",
+    "platform": "steam",
+    "title": "Vampire Party",
+    "image": "https://www.gamerpower.com/offers/1b/6b256a77eb1bf.jpg",
+    "description": "The Vampire Survivors folks are throwing a party! Vampire Party is free to keep on Steam for 48 hours, until December 20. Up to 4 players throw rocks at each other in this surreal party game from poncle, with online and split-screen chaos.",
+    "claimUrl": "https://www.gamerpower.com/open/vampire-party-steam-giveaway",
+    "startDate": "2026-12-18T17:48:18",
+    "endDate": "2026-12-21T05:29:00",
+    "source": "auto",
+    "feed": "gamerpower"
+  },
+  {
+    "id": "gog-circle-empires",
+    "platform": "gog",
+    "title": "Circle Empires",
+    "image": "https://www.gamerpower.com/offers/1b/6b253db08cc1f.jpg",
+    "description": "Build an empire one circle at a time! Circle Empires is free to keep on GOG for a limited time as part of their holiday giveaway. Expand across interconnected circles, plunder loot, recruit creatures and heroes, and crush rival empires in this fast-paced strategy game from Luminous.",
+    "claimUrl": "https://www.gamerpower.com/open/circle-empires-gog-giveaway",
+    "startDate": "2026-12-18T14:44:15",
+    "endDate": "2026-12-22T05:29:00",
     "source": "auto",
     "feed": "gamerpower"
   },

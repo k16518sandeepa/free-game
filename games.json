@@ -10,40 +10,16 @@
     "endDate": "2026-10-12T22:30:00"
   },
   {
-    "id": "epic-1000xresist",
+    "id": "epic-graveyard-keeper",
     "platform": "epic",
-    "title": "1000xRESIST",
-    "image": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg",
-    "description": "1000xRESIST",
-    "claimUrl": "https://store.epicgames.com/en-US/p/1000xresist-fd0537",
-    "startDate": "2026-12-19T21:30:00",
-    "endDate": "2026-12-20T21:30:00",
+    "title": "Graveyard Keeper",
+    "image": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png",
+    "description": "Graveyard Keeper",
+    "claimUrl": "https://store.epicgames.com/en-US/p/graveyard-keeper-fa5116",
+    "startDate": "2026-12-20T21:30:00",
+    "endDate": "2026-12-21T21:30:00",
     "source": "auto",
     "feed": "epic"
-  },
-  {
-    "id": "itch-molokaust",
-    "platform": "itch",
-    "title": "MOLOKAUST",
-    "image": "https://www.gamerpower.com/offers/1b/6ae25ef1a9917.jpg",
-    "description": "Download MOLOKAUST for free via itch.io! MOLOKAUST is a 3d first-person survival game with realistic graphics and unforgiving gameplay.",
-    "claimUrl": "https://www.gamerpower.com/open/molokaust-itch-io-giveaway",
-    "startDate": "2026-10-28T22:15:37",
-    "endDate": "2026-12-21T05:29:00",
-    "source": "auto",
-    "feed": "gamerpower"
-  },
-  {
-    "id": "steam-vampire-party",
-    "platform": "steam",
-    "title": "Vampire Party",
-    "image": "https://www.gamerpower.com/offers/1b/6b256a77eb1bf.jpg",
-    "description": "The Vampire Survivors folks are throwing a party! Vampire Party is free to keep on Steam for 48 hours, until December 20. Up to 4 players throw rocks at each other in this surreal party game from poncle, with online and split-screen chaos.",
-    "claimUrl": "https://www.gamerpower.com/open/vampire-party-steam-giveaway",
-    "startDate": "2026-12-18T17:48:18",
-    "endDate": "2026-12-21T05:29:00",
-    "source": "auto",
-    "feed": "gamerpower"
   },
   {
     "id": "gog-circle-empires",

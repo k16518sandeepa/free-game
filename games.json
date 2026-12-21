@@ -10,18 +10,6 @@
     "endDate": "2026-10-12T22:30:00"
   },
   {
-    "id": "epic-graveyard-keeper",
-    "platform": "epic",
-    "title": "Graveyard Keeper",
-    "image": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png",
-    "description": "Graveyard Keeper",
-    "claimUrl": "https://store.epicgames.com/en-US/p/graveyard-keeper-fa5116",
-    "startDate": "2026-12-20T21:30:00",
-    "endDate": "2026-12-21T21:30:00",
-    "source": "auto",
-    "feed": "epic"
-  },
-  {
     "id": "gog-circle-empires",
     "platform": "gog",
     "title": "Circle Empires",
@@ -32,6 +20,18 @@
     "endDate": "2026-12-22T05:29:00",
     "source": "auto",
     "feed": "gamerpower"
+  },
+  {
+    "id": "epic-demonic-mahjong",
+    "platform": "epic",
+    "title": "Demonic Mahjong",
+    "image": "https://cdn1.epicgames.com/spt-assets/deab0f327953498eadab2da419bd91f6/demonic-mahjong-185x7.png",
+    "description": "Demonic Mahjong",
+    "claimUrl": "https://store.epicgames.com/en-US/p/demonic-mahjong-b2778d",
+    "startDate": "2026-12-21T21:30:00",
+    "endDate": "2026-12-22T21:30:00",
+    "source": "auto",
+    "feed": "epic"
   },
   {
     "id": "epic-the-dark-meadow-mobile",

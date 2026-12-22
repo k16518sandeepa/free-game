@@ -10,18 +10,6 @@
     "endDate": "2026-10-12T22:30:00"
   },
   {
-    "id": "gog-circle-empires",
-    "platform": "gog",
-    "title": "Circle Empires",
-    "image": "https://www.gamerpower.com/offers/1b/6b253db08cc1f.jpg",
-    "description": "Build an empire one circle at a time! Circle Empires is free to keep on GOG for a limited time as part of their holiday giveaway. Expand across interconnected circles, plunder loot, recruit creatures and heroes, and crush rival empires in this fast-paced strategy game from Luminous.",
-    "claimUrl": "https://www.gamerpower.com/open/circle-empires-gog-giveaway",
-    "startDate": "2026-12-18T14:44:15",
-    "endDate": "2026-12-22T05:29:00",
-    "source": "auto",
-    "feed": "gamerpower"
-  },
-  {
     "id": "epic-demonic-mahjong",
     "platform": "epic",
     "title": "Demonic Mahjong",

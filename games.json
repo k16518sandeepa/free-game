@@ -10,28 +10,16 @@
     "endDate": "2026-10-12T22:30:00"
   },
   {
-    "id": "epic-fortune-seller",
+    "id": "epic-sea-of-stars-sunset-edition",
     "platform": "epic",
-    "title": "Fortune Seller",
-    "image": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg",
-    "description": "Fortune Seller",
-    "claimUrl": "https://store.epicgames.com/en-US/p/fortune-seller-218103",
-    "startDate": "2026-12-23T21:30:00",
-    "endDate": "2026-12-24T21:30:00",
+    "title": "Sea of Stars: Sunset Edition",
+    "image": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg",
+    "description": "Sea of Stars: Sunset Edition",
+    "claimUrl": "https://store.epicgames.com/en-US/p/sea-of-stars-sunset-edition-c9cf97",
+    "startDate": "2026-12-24T21:30:00",
+    "endDate": "2026-12-25T21:30:00",
     "source": "auto",
     "feed": "epic"
-  },
-  {
-    "id": "epic-the-dark-meadow-mobile",
-    "platform": "epic",
-    "title": "The Dark Meadow (Mobile)",
-    "image": "https://www.gamerpower.com/offers/1b/6b24205b9fe59.jpg",
-    "description": "The Dark Meadow is free until December 24 on the Epic Games Store App for Android and iOS. Explore the ruins of Montclair Hospital with a crossbow and sword in this dark fairytale game from Phosphor Games. Note: May not be available in all regions.",
-    "claimUrl": "https://www.gamerpower.com/open/the-dark-meadow-mobile-giveaway",
-    "startDate": "2026-12-17T18:18:11",
-    "endDate": "2026-12-25T05:29:00",
-    "source": "auto",
-    "feed": "gamerpower"
   },
   {
     "id": "epic-bunnyhop",
@@ -41,6 +29,18 @@
     "description": "Hop into something adorable! Bunnyhop is a cozy little side-scrolling adventure set in Cloverbell Valley, where you'll bounce through all four changing seasons gathering fresh veggies and rescuing your bunny buddies. And right now you can grab it free to keep on the Epic Games Store until December 3",
     "claimUrl": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
     "startDate": "2026-12-14T23:20:51",
+    "endDate": "2027-01-01T05:29:00",
+    "source": "auto",
+    "feed": "gamerpower"
+  },
+  {
+    "id": "epic-calico-mobile",
+    "platform": "epic",
+    "title": "Calico (Mobile)",
+    "image": "https://www.gamerpower.com/offers/1b/6b2d4400c38b7.jpg",
+    "description": "Calico is a cozy day-in-the-life sim about rebuilding a cat café. It's free on the Epic Games Store mobile app this week, so claim it before the offer ends. Decorate the café, fill it with cute animals and help the townsfolk with their requests.",
+    "claimUrl": "https://www.gamerpower.com/open/calico-mobile-giveaway",
+    "startDate": "2026-12-24T16:43:22",
     "endDate": "2027-01-01T05:29:00",
     "source": "auto",
     "feed": "gamerpower"

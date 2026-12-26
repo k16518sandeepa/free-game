@@ -10,30 +10,6 @@
     "endDate": "2026-10-12T22:30:00"
   },
   {
-    "id": "itch-poubelle-city",
-    "platform": "itch",
-    "title": "Poubelle City",
-    "image": "https://www.gamerpower.com/offers/1b/6a9990ba771d1.jpg",
-    "description": "Download Poubelle City for free via Itch.io! Poubelle City is a 2d narrative adventure game with funny characters.",
-    "claimUrl": "https://www.gamerpower.com/open/poubelle-city-itch-io-giveaway",
-    "startDate": "2026-12-23T16:52:34",
-    "endDate": "2026-12-26T05:29:00",
-    "source": "auto",
-    "feed": "gamerpower"
-  },
-  {
-    "id": "itch-saga-of-the-moon-priestess",
-    "platform": "itch",
-    "title": "Saga of the Moon Priestess",
-    "image": "https://www.gamerpower.com/offers/1b/694d5a27e244c.jpg",
-    "description": "Download Saga of the Moon Priestess for free via Itch.io! Saga of the Moon Priestess is a 2d retro top-down adventure game inspired by 16-bit classics.",
-    "claimUrl": "https://www.gamerpower.com/open/saga-of-the-moon-priestess-itch-io-giveaway",
-    "startDate": "2026-12-25T14:37:06",
-    "endDate": "2026-12-26T05:29:00",
-    "source": "auto",
-    "feed": "gamerpower"
-  },
-  {
     "id": "epic-deathloop",
     "platform": "epic",
     "title": "DEATHLOOP",
@@ -54,6 +30,18 @@
     "claimUrl": "https://www.gamerpower.com/open/memoria-gog-giveaway",
     "startDate": "2026-12-25T15:08:18",
     "endDate": "2026-12-29T05:29:00",
+    "source": "auto",
+    "feed": "gamerpower"
+  },
+  {
+    "id": "epic-the-seven-enchantments",
+    "platform": "epic",
+    "title": "The Seven Enchantments",
+    "image": "https://www.gamerpower.com/offers/1b/6b2ee6f83ade8.jpg",
+    "description": "Explore a cursed village today! The Seven Enchantments is free on the Epic Games Store through a special developer giveaway. The Seven Enchantments is a first-person folk horror adventure from Revolt Entertainment.",
+    "claimUrl": "https://www.gamerpower.com/open/the-seven-enchantments-epic-games-giveaway",
+    "startDate": "2026-12-25T22:32:30",
+    "endDate": "2026-12-30T05:29:00",
     "source": "auto",
     "feed": "gamerpower"
   },

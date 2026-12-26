@@ -10,14 +10,14 @@
     "endDate": "2026-10-12T22:30:00"
   },
   {
-    "id": "epic-deathloop",
+    "id": "epic-unbeatable",
     "platform": "epic",
-    "title": "DEATHLOOP",
-    "image": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
-    "description": "DEATHLOOP",
-    "claimUrl": "https://store.epicgames.com/en-US/p/deathloop",
-    "startDate": "2026-12-25T21:30:00",
-    "endDate": "2026-12-26T21:30:00",
+    "title": "UNBEATABLE",
+    "image": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg",
+    "description": "UNBEATABLE",
+    "claimUrl": "https://store.epicgames.com/en-US/p/unbeatable-e0ea49",
+    "startDate": "2026-12-26T21:30:00",
+    "endDate": "2026-12-27T21:30:00",
     "source": "auto",
     "feed": "epic"
   },

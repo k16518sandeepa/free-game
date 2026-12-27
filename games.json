@@ -10,14 +10,14 @@
     "endDate": "2026-10-12T22:30:00"
   },
   {
-    "id": "epic-unbeatable",
+    "id": "epic-monument-valley-3",
     "platform": "epic",
-    "title": "UNBEATABLE",
-    "image": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg",
-    "description": "UNBEATABLE",
-    "claimUrl": "https://store.epicgames.com/en-US/p/unbeatable-e0ea49",
-    "startDate": "2026-12-26T21:30:00",
-    "endDate": "2026-12-27T21:30:00",
+    "title": "Monument Valley 3",
+    "image": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png",
+    "description": "Monument Valley 3",
+    "claimUrl": "https://store.epicgames.com/en-US/p/monument-valley-3-e8f642",
+    "startDate": "2026-12-27T21:30:00",
+    "endDate": "2026-12-28T21:30:00",
     "source": "auto",
     "feed": "epic"
   },

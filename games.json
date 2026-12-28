@@ -10,28 +10,16 @@
     "endDate": "2026-10-12T22:30:00"
   },
   {
-    "id": "epic-monument-valley-3",
+    "id": "epic-alien-isolation",
     "platform": "epic",
-    "title": "Monument Valley 3",
-    "image": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png",
-    "description": "Monument Valley 3",
-    "claimUrl": "https://store.epicgames.com/en-US/p/monument-valley-3-e8f642",
-    "startDate": "2026-12-27T21:30:00",
-    "endDate": "2026-12-28T21:30:00",
+    "title": "Alien: Isolation",
+    "image": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg",
+    "description": "Alien: Isolation",
+    "claimUrl": "https://store.epicgames.com/en-US/p/alien-isolation",
+    "startDate": "2026-12-28T21:30:00",
+    "endDate": "2026-12-29T21:30:00",
     "source": "auto",
     "feed": "epic"
-  },
-  {
-    "id": "gog-memoria",
-    "platform": "gog",
-    "title": "Memoria",
-    "image": "https://www.gamerpower.com/offers/1b/6b2e7f484d570.jpg",
-    "description": "Memoria is free on GOG right now, DRM-free to keep. Memoria is a point-and-click fantasy adventure set in The Dark Eye universe, following two heroes separated by 500 years.",
-    "claimUrl": "https://www.gamerpower.com/open/memoria-gog-giveaway",
-    "startDate": "2026-12-25T15:08:18",
-    "endDate": "2026-12-29T05:29:00",
-    "source": "auto",
-    "feed": "gamerpower"
   },
   {
     "id": "epic-the-seven-enchantments",

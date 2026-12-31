@@ -308,17 +308,5 @@
     "endDate": null,
     "source": "auto",
     "feed": "gamerpower"
-  },
-  {
-    "id": "steam-dwarven-realms-key",
-    "platform": "steam",
-    "title": "Dwarven Realms Key",
-    "image": "https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg",
-    "description": "Claim free Steam keys for Dwarven Realms! Dwarven Realms is a 3D action-packed ARPG with epic powers and endless possibilities. Please note this Steam Key giveaway requires 10 ARP (Arena Reward Points) to claim a key. Fortunately, you can earn ARP daily for free.",
-    "claimUrl": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway",
-    "startDate": "2026-07-16T18:45:06",
-    "endDate": null,
-    "source": "auto",
-    "feed": "gamerpower"
   }
 ]

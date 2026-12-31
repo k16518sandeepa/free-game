@@ -10,18 +10,6 @@
     "endDate": "2026-10-12T22:30:00"
   },
   {
-    "id": "epic-another-crab-s-treasure",
-    "platform": "epic",
-    "title": "Another Crab's Treasure",
-    "image": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg",
-    "description": "Another Crab's Treasure",
-    "claimUrl": "https://store.epicgames.com/en-US/p/another-crabs-treasure-643c46",
-    "startDate": "2026-12-30T21:30:00",
-    "endDate": "2026-12-31T21:30:00",
-    "source": "auto",
-    "feed": "epic"
-  },
-  {
     "id": "epic-bunnyhop",
     "platform": "epic",
     "title": "Bunnyhop",
@@ -29,18 +17,6 @@
     "description": "Hop into something adorable! Bunnyhop is a cozy little side-scrolling adventure set in Cloverbell Valley, where you'll bounce through all four changing seasons gathering fresh veggies and rescuing your bunny buddies. And right now you can grab it free to keep on the Epic Games Store until December 3",
     "claimUrl": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
     "startDate": "2026-12-14T23:20:51",
-    "endDate": "2027-01-01T05:29:00",
-    "source": "auto",
-    "feed": "gamerpower"
-  },
-  {
-    "id": "epic-calico-mobile",
-    "platform": "epic",
-    "title": "Calico (Mobile)",
-    "image": "https://www.gamerpower.com/offers/1b/6b2d4400c38b7.jpg",
-    "description": "Calico is a cozy day-in-the-life sim about rebuilding a cat café. It's free on the Epic Games Store mobile app this week, so claim it before the offer ends. Decorate the café, fill it with cute animals and help the townsfolk with their requests.",
-    "claimUrl": "https://www.gamerpower.com/open/calico-mobile-giveaway",
-    "startDate": "2026-12-24T16:43:22",
     "endDate": "2027-01-01T05:29:00",
     "source": "auto",
     "feed": "gamerpower"
@@ -258,6 +234,30 @@
     "claimUrl": "https://www.gamerpower.com/open/will-glow-the-wisp-itchio",
     "startDate": "2026-12-11T16:08:44",
     "endDate": "2027-01-06T05:29:59",
+    "source": "auto",
+    "feed": "gamerpower"
+  },
+  {
+    "id": "epic-payday-3",
+    "platform": "epic",
+    "title": "PAYDAY 3",
+    "image": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-xcwwt.jpg",
+    "description": "PAYDAY 3",
+    "claimUrl": "https://store.epicgames.com/en-US/p/payday-3",
+    "startDate": "2026-12-31T21:30:00",
+    "endDate": "2027-01-07T21:30:00",
+    "source": "auto",
+    "feed": "epic"
+  },
+  {
+    "id": "epic-mark-of-the-deep-mobile",
+    "platform": "epic",
+    "title": "Mark of the Deep (Mobile)",
+    "image": "https://www.gamerpower.com/offers/1b/6b3683c6f3c55.jpg",
+    "description": "Mark of the Deep is a hand-drawn isometric soulslike metroidvania, and the Mobile version is free on the Epic Games Store App right now. Claim it before January 7 and it's yours to keep on mobile.",
+    "claimUrl": "https://www.gamerpower.com/open/mark-of-the-deep-mobile-epic-games-giveaway",
+    "startDate": "2026-12-31T17:05:48",
+    "endDate": "2027-01-08T05:29:00",
     "source": "auto",
     "feed": "gamerpower"
   },

@@ -10,66 +10,6 @@
     "endDate": "2026-10-12T22:30:00"
   },
   {
-    "id": "epic-bunnyhop",
-    "platform": "epic",
-    "title": "Bunnyhop",
-    "image": "https://www.gamerpower.com/offers/1b/6b207153c5fa5.jpg",
-    "description": "Hop into something adorable! Bunnyhop is a cozy little side-scrolling adventure set in Cloverbell Valley, where you'll bounce through all four changing seasons gathering fresh veggies and rescuing your bunny buddies. And right now you can grab it free to keep on the Epic Games Store until December 3",
-    "claimUrl": "https://www.gamerpower.com/open/bunnyhop-epic-games-giveaway",
-    "startDate": "2026-12-14T23:20:51",
-    "endDate": "2027-01-01T05:29:00",
-    "source": "auto",
-    "feed": "gamerpower"
-  },
-  {
-    "id": "itch-dire-echo-itchio",
-    "platform": "itch",
-    "title": "Dire Echo (itchio)",
-    "image": "https://www.gamerpower.com/offers/1b/6a27eafa35794.jpg",
-    "description": "Explore deep space with this giveaway. Get Dire Echo for free on itch.io, a 3d sci-fi first-person exploration game featuring impressive visuals.",
-    "claimUrl": "https://www.gamerpower.com/open/dire-echo-itchio-giveaway",
-    "startDate": "2026-12-23T20:23:19",
-    "endDate": "2027-01-01T05:29:00",
-    "source": "auto",
-    "feed": "gamerpower"
-  },
-  {
-    "id": "itch-nightbell",
-    "platform": "itch",
-    "title": "NIGHTBELL",
-    "image": "https://www.gamerpower.com/offers/1b/6a456f543d3c9.jpg",
-    "description": "Download NIGHTBELL for free on Itch.io until December 31 2026. NIGHTBELL is a 3d first person game with a creepy atmosphere. Check it out.",
-    "claimUrl": "https://www.gamerpower.com/open/nightbell-itch-io-giveaway",
-    "startDate": "2026-12-23T21:19:40",
-    "endDate": "2027-01-01T05:29:00",
-    "source": "auto",
-    "feed": "gamerpower"
-  },
-  {
-    "id": "itch-rulebound",
-    "platform": "itch",
-    "title": "Rulebound",
-    "image": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
-    "description": "Score Rulebound for free via itch.io! Rulebound is a 3d surreal incremental game where survival depends on split attention.",
-    "claimUrl": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway",
-    "startDate": "2026-11-27T23:40:28",
-    "endDate": "2027-01-01T05:29:00",
-    "source": "auto",
-    "feed": "gamerpower"
-  },
-  {
-    "id": "itch-madness-inside",
-    "platform": "itch",
-    "title": "Madness Inside",
-    "image": "https://www.gamerpower.com/offers/1b/67c76007697b3.jpg",
-    "description": "Download Madness Inside for free on Itch.io! Madness Inside is an indie psychological walking simulator where you explore a psychiatric hospital.",
-    "claimUrl": "https://www.gamerpower.com/open/madness-inside-itch-io-giveaway",
-    "startDate": "2026-12-23T14:33:43",
-    "endDate": "2027-01-01T05:29:59",
-    "source": "auto",
-    "feed": "gamerpower"
-  },
-  {
     "id": "itch-hotdog-killer",
     "platform": "itch",
     "title": "Hotdog Killer",
@@ -294,6 +234,18 @@
     "claimUrl": "https://www.gamerpower.com/open/two-skateboards-driving-simulator-epic-games-giveaway",
     "startDate": "2026-12-27T23:54:52",
     "endDate": "2027-01-11T05:29:00",
+    "source": "auto",
+    "feed": "gamerpower"
+  },
+  {
+    "id": "itch-madness-inside",
+    "platform": "itch",
+    "title": "Madness Inside",
+    "image": "https://www.gamerpower.com/offers/1b/67c76007697b3.jpg",
+    "description": "Download Madness Inside for free on Itch.io! Madness Inside is an indie psychological walking simulator where you explore a psychiatric hospital.",
+    "claimUrl": "https://www.gamerpower.com/open/madness-inside-itch-io-giveaway",
+    "startDate": "2026-12-23T14:33:43",
+    "endDate": "2028-01-01T05:29:59",
     "source": "auto",
     "feed": "gamerpower"
   },

@@ -10,66 +10,6 @@
     "endDate": "2026-10-12T22:30:00"
   },
   {
-    "id": "itch-hotdog-killer",
-    "platform": "itch",
-    "title": "Hotdog Killer",
-    "image": "https://www.gamerpower.com/offers/1b/6b2e83d619786.jpg",
-    "description": "Hotdog Killer is exactly as silly as it sounds. It's free on itch.io right now, so grab the full game while the sale lasts. A weird little indie to add to the pile.",
-    "claimUrl": "https://www.gamerpower.com/open/hotdog-killer-itch-io-giveaway",
-    "startDate": "2026-12-25T15:07:18",
-    "endDate": "2027-01-02T05:29:00",
-    "source": "auto",
-    "feed": "gamerpower"
-  },
-  {
-    "id": "itch-liminal-lane",
-    "platform": "itch",
-    "title": "Liminal Lane",
-    "image": "https://www.gamerpower.com/offers/1b/69fe517a04b6a.jpg",
-    "description": "Ready for a short walk? Grab Liminal Lane for free on itch.io until January 1st. Liminal Lane is a very short 3d first person walking simulator.",
-    "claimUrl": "https://www.gamerpower.com/open/liminal-lane-itch-io-giveaway",
-    "startDate": "2026-12-23T19:50:40",
-    "endDate": "2027-01-02T05:29:00",
-    "source": "auto",
-    "feed": "gamerpower"
-  },
-  {
-    "id": "itch-liminal-space-holiday",
-    "platform": "itch",
-    "title": "Liminal Space Holiday",
-    "image": "https://www.gamerpower.com/offers/1b/6aa2ad0a69420.jpg",
-    "description": "Enjoy a Liminal Space Holiday! Score Liminal Space Holiday for free via Itch.io! Liminal Space Holiday is a retro nostalgic adventure game with 3d graphics.",
-    "claimUrl": "https://www.gamerpower.com/open/liminal-space-holiday-itch-io-giveaway",
-    "startDate": "2026-12-23T14:43:46",
-    "endDate": "2027-01-02T05:29:00",
-    "source": "auto",
-    "feed": "gamerpower"
-  },
-  {
-    "id": "itch-sleep-demon-itchio",
-    "platform": "itch",
-    "title": "Sleep Demon (Itchio)",
-    "image": "https://www.gamerpower.com/offers/1b/69ca788f5d0d4.jpg",
-    "description": "Download Sleep Demon for free on Itch.io, a indie single player walking simulator game about sleep paralysis.",
-    "claimUrl": "https://www.gamerpower.com/open/sleep-demon-itchio-giveaway",
-    "startDate": "2026-07-02T01:54:19",
-    "endDate": "2027-01-02T05:29:00",
-    "source": "auto",
-    "feed": "gamerpower"
-  },
-  {
-    "id": "itch-the-lost-painter-itchio",
-    "platform": "itch",
-    "title": "The Lost Painter (itchio)",
-    "image": "https://www.gamerpower.com/offers/1b/69e7686e9561b.jpg",
-    "description": "Are you into liminal spaces? You can grab The Lost Painter for free on itch.io, it’s a single-player, first-person atmospheric walking sim.",
-    "claimUrl": "https://www.gamerpower.com/open/the-lost-painter-itchio-giveaway",
-    "startDate": "2026-12-23T13:37:10",
-    "endDate": "2027-01-02T05:29:00",
-    "source": "auto",
-    "feed": "gamerpower"
-  },
-  {
     "id": "gog-anna-s-quest",
     "platform": "gog",
     "title": "Anna's Quest",
